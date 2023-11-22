@@ -59,8 +59,7 @@ Ik heb niet alle properties gebruikt, maar ik ga ze wel toepassen in mijn eigen 
 
 
 ### Structuur
-Ik probeer overal dezelfde structuur aan te houden.
-zo gebruik ik vrijwel altijd deze volgorde:
+Ik gebruik over het algemeen deze structuur: 
 ```
 display: flex;
 flex-direction: column:
