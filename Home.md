@@ -22,26 +22,29 @@ Momenteel worden er alleen custom properties gebruikt voor kleuren, en een trans
 
 ```
 :root {
-  --primary: #ec0201;
-  --base: #fff;
-  --dark: #000;
-  --lighter: #d4d4d4;
-  --light: #969696;
-  --mediumcolor: #565656;
+  --accent-color: #ec0201;
+  --primary-color: #fff;
+  --secondary-color: #000;
+  --tertiary-color: #969696;
+  --extra-color: #565656;
 
-  --spacing-one: 0.8em;
-  --spacing-half: 0.4em;
-  --spacing-two: 1.75em;
-  --spacing-small: 0.2em;
-  --spacing-smaller: 0.1em;
-  --spacing-big: 1.4em;
+  --spacing-big: 1.4rem;
+  --spacing-reg: 0.8rem;
+  --spacing-half: 0.4rem;
+  --spacing-small: 0.2rem;
 
-  --heading-one: 3em;
-  --heading-two: 1.75em;
-  --heading-three: 1.5em
+  --heading-one: 3rem;
+  --heading-two: 2.25rem;
+  --heading-three: 1.75rem;
 
   --bigfont: "AvenirBlack", Arial, Helvetica, sans-serif;
   --regularfont: "AvenirMedium", Arial, Helvetica, sans-serif;
   --romanfont: "AvenirRoman", Arial, Helvetica, sans-serif;
+
+  --border-one: 1px solid black;
+  --border-radius: 6px;
 }
+
+
+
 ```
