@@ -20,6 +20,9 @@ Momenteel worden er alleen custom properties gebruikt voor kleuren, en een trans
 
 # Ontwerpen/bouwen
 
+Voor deze opdracht heb ik een deel van mijn werk uit de [Living Styleguide](https://github.com/yujing-student/look-and-feel-living-styleguide) gebruikt, namelijk de typografie.
+In de code heb ik de volgende custom properties gebruikt:
+
 ```
 :root {
   --accent-color: #ec0201;
@@ -44,7 +47,7 @@ Momenteel worden er alleen custom properties gebruikt voor kleuren, en een trans
   --border-one: 1px solid black;
   --border-radius: 6px;
 }
-
-
-
 ```
+
+Je kunt het ook [hier bekijken in de code](https://github.com/lisagjh/look-and-feel-custom-properties/blob/fa21b1b5458a772119a225bbcf312d86847a24be/style.css#L20-L42) zelf.
+
