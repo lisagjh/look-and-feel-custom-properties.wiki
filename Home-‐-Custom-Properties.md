@@ -51,5 +51,52 @@ In de code heb ik de volgende custom properties gebruikt:
 
 Je kunt het ook [hier bekijken in de code](https://github.com/lisagjh/look-and-feel-custom-properties/blob/fa21b1b5458a772119a225bbcf312d86847a24be/style.css#L20-L42) zelf.
 
+### Naamgeving
+Voor de naamgeving heb ik de kebab methode gebruikt, met een regular dash.
+De variables met 'spacing' gebruik ik voor margin en padding.
+
 Ik heb niet alle properties gebruikt, maar ik ga ze wel toepassen in mijn eigen project.
 
+
+### Structuur
+Ik probeer overal dezelfde structuur aan te houden.
+zo gebruik ik vrijwel altijd deze volgorde:
+```
+display: flex;
+flex-direction: column:
+/* andere flex en positie dingen */
+
+background-color: white;
+
+font-family: arial;
+font-size: 2rem;
+color: black;
+/* andere dingen gerelateerd aan kleur en font*/
+
+width: 100vw;
+max-width: 2rem
+height: 100vh;
+max-height: 3rem;
+padding: 1rem;
+margin: 0.5rem;
+/* andere grootte elementen */
+
+border: 1px solid black;
+border-radius: 6px;
+/* alles gerelateerd aan border*/
+
+en hier al het andere
+
+```
+
+
+[Voorbeeld:](https://github.com/lisagjh/look-and-feel-custom-properties/blob/fa21b1b5458a772119a225bbcf312d86847a24be/style.css#L125-L131)
+```
+.heading-example {
+  width: 80%;
+  padding: var(--spacing-reg);
+  margin-bottom: var(--spacing-big);
+  border: var(--border-one);
+  border-radius: var(--border-radius);
+}
+```
