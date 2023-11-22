@@ -51,14 +51,14 @@ In de code heb ik de volgende custom properties gebruikt:
 
 Je kunt het ook [hier bekijken in de code](https://github.com/lisagjh/look-and-feel-custom-properties/blob/fa21b1b5458a772119a225bbcf312d86847a24be/style.css#L20-L42) zelf.
 
-### Naamgeving
+## Naamgeving
 Voor de naamgeving heb ik de kebab methode gebruikt, met een regular dash.
 De variables met 'spacing' gebruik ik voor margin en padding.
 
 Ik heb niet alle properties gebruikt, maar ik ga ze wel toepassen in mijn eigen project.
 
 
-### Structuur
+## Structuur
 Ik gebruik over het algemeen deze structuur: 
 ```
 display: flex;
