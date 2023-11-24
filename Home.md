@@ -7,7 +7,7 @@ https://lisagjh.github.io/look-and-feel-custom-properties/
 
 Momenteel worden er alleen custom properties gebruikt voor kleuren, en een transitie. 
 
-```
+```css
 :root {
   /* Colors */
   --black: #000;
@@ -26,7 +26,7 @@ Momenteel worden er alleen custom properties gebruikt voor kleuren, en een trans
 Voor deze opdracht heb ik een deel van mijn werk uit de [Living Styleguide](https://github.com/yujing-student/look-and-feel-living-styleguide) gebruikt, namelijk de typografie.
 In de code heb ik de volgende custom properties gebruikt:
 
-```
+```css
 :root {
   --bigfont: "AvenirBlack", Arial, Helvetica, sans-serif;
   --regularfont: "AvenirMedium", Arial, Helvetica, sans-serif;
